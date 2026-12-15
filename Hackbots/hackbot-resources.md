@@ -11,3 +11,4 @@
 - [https://executiveoffense.beehiiv.com/p/ai-hackbots-part-1](https://executiveoffense.beehiiv.com/p/ai-hackbots-part-1)
 - [https://chndlrx.com/posts/how-to-build-ai-hackbots/](https://chndlrx.com/posts/how-to-build-ai-hackbots/)
 - [https://devansh.bearblog.dev/needle-in-the-haystack/](https://devansh.bearblog.dev/needle-in-the-haystack/)
+- [https://josephthacker.com/hacking/2026/07/01/we-built-a-hackbot.html](https://josephthacker.com/hacking/2026/07/01/we-built-a-hackbot.html) 
